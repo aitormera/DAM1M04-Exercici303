@@ -1,0 +1,39 @@
+{{> header}}
+{{> menu}}
+
+<main>
+    <h1>Afegir pel·lícula</h1>
+
+    <form action="/afegirPeli" method="POST">
+        <p>
+            <label>Títol:<br>
+                <input type="text" name="title" maxlength="255" required>
+            </label>
+        </p>
+        <p>
+            <label>Descripció:<br>
+                <textarea name="description" rows="4" cols="50"></textarea>
+            </label>
+        </p>
+        <p>
+            <label>Any:<br>
+                <input type="number" name="release_year" min="1901" max="2155">
+            </label>
+        </p>
+        <p>
+            <label>Idioma:<br>
+                <select name="language_id" required>
+                    {{#each languages}}
+                        <option value="{{language_id}}">{{name}}</option>
+                    {{/each}}
+                </select>
+            </label>
+        </p>
+        <p>
+            <button type="submit">Afegir</button>
+            <a href="/movies">Cancel·lar</a>
+        </p>
+    </form>
+</main>
+
+{{> footer}}

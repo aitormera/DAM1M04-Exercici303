@@ -1,0 +1,26 @@
+{{> header}}
+{{> menu}}
+
+<main>
+    <h1>Benvingut al Videoclub (Inici)</h1>
+
+    <h2>Top 5 Pel·lícules</h2>
+    <ul>
+        {{#each movies}}
+            <li>
+                <strong>{{title}}</strong> ({{release_year}})<br>
+                <em>Actors:</em> {{actors}}<br>
+                
+            </li>
+        {{/each}}
+    </ul>
+
+    <h2>Top 5 Categories</h2>
+    <ul>
+        {{#each categories}}
+            <li>{{name}}</li>
+        {{/each}}
+    </ul>
+</main>
+
+{{> footer}}

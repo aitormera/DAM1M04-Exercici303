@@ -1,0 +1,31 @@
+{{> header}}
+{{> menu}}
+
+<main>
+    <h1>Llista de Pel·lícules (15 primeres)</h1>
+    <p><a href="/movieAdd">Afegir pel·lícula</a></p>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Títol</th>
+                <th>Any</th>
+                <th>Descripció</th>
+                <th>Actors</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{#each movies}}
+            <tr>
+                <td>{{film_id}}</td>
+                <td><a href="/movie/{{film_id}}">{{title}}</a></td>
+                <td>{{release_year}}</td>
+                <td>{{description}}</td>
+                <td>{{actors}}</td>
+            </tr>
+            {{/each}}
+        </tbody>
+    </table>
+</main>
+
+{{> footer}}

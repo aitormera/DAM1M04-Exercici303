@@ -1,0 +1,21 @@
+{{> header}}
+{{> menu}}
+
+<main>
+    <h1>{{movie.title}}</h1>
+    <ul>
+        <li><strong>ID:</strong> {{movie.film_id}}</li>
+        <li><strong>Any:</strong> {{movie.release_year}}</li>
+        <li><strong>Descripció:</strong> {{movie.description}}</li>
+        <li><strong>Idioma:</strong> {{movie.language_name}}</li>
+        <li><strong>Durada:</strong> {{movie.length}} min</li>
+        <li><strong>Rating:</strong> {{movie.rating}}</li>
+    </ul>
+
+    <p>
+        <a href="/movieEdit/{{movie.film_id}}">Editar</a> |
+        <a href="/movies">Tornar</a>
+    </p>
+</main>
+
+{{> footer}}

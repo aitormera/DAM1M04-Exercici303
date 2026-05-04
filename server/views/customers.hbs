@@ -1,0 +1,28 @@
+{{> header}}
+{{> menu}}
+
+<main>
+    <h1>Llista de Clients (25 primers)</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nom</th>
+                <th>Cognom</th>
+                <th>Primers 5 lloguers</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{#each customers}}
+            <tr>
+                <td>{{customer_id}}</td>
+                <td>{{first_name}}</td>
+                <td>{{last_name}}</td>
+                <td>{{rentals}}</td>
+            </tr>
+            {{/each}}
+        </tbody>
+    </table>
+</main>
+
+{{> footer}}
